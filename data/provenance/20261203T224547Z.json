@@ -1,0 +1,31 @@
+{
+  "snapshot_id": "20261203T224547Z",
+  "path": "light",
+  "captured_utc": "2026-12-03T22:46:50.200452+00:00",
+  "upstream_lastupdated_raw": "2026-12-03 16:42:41.70 (Eastern Time)",
+  "lastupdated_url": "https://jacobfilipp.com/hammerdata/hammer-lastupdated.txt",
+  "archives": [
+    {
+      "url": "https://jacobfilipp.com/hammerdata/hammer-3-compressed.zip",
+      "filename": "hammer-3-compressed.zip",
+      "download_started_utc": "2026-12-03T22:45:48.484340+00:00",
+      "download_finished_utc": "2026-12-03T22:46:50.161548+00:00",
+      "bytes": 1065055329,
+      "sha256": "6c2a9a1906d659fb24098c460e21463d2b8afd2179c06fbe304a7a2b2fd79474"
+    }
+  ],
+  "archive_retained": false,
+  "load_filter": {
+    "load_filter": "vendors=Metro,Walmart",
+    "product_rows_source": 197717,
+    "product_rows_loaded": 64925,
+    "raw_rows_source": 82505553,
+    "raw_rows_loaded": 16718328
+  },
+  "extract": {
+    "extract_date": "2026-12-03",
+    "products_shipped": 3526,
+    "built_utc": "2026-12-03T23:01:19.903391+00:00"
+  },
+  "run": "fallback on the owner's PC (scripts/refresh_fallback.py)"
+}
