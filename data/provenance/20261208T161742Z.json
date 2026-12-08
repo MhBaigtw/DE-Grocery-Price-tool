@@ -1,0 +1,31 @@
+{
+  "snapshot_id": "20261208T161742Z",
+  "path": "light",
+  "captured_utc": "2026-12-08T16:17:56.242666+00:00",
+  "upstream_lastupdated_raw": "2026-12-07 16:18:10.50 (Eastern Time)",
+  "lastupdated_url": "https://jacobfilipp.com/hammerdata/hammer-lastupdated.txt",
+  "archives": [
+    {
+      "url": "https://jacobfilipp.com/hammerdata/hammer-3-compressed.zip",
+      "filename": "hammer-3-compressed.zip",
+      "download_started_utc": "2026-12-08T16:17:42.327648+00:00",
+      "download_finished_utc": "2026-12-08T16:17:56.242553+00:00",
+      "bytes": 1070583493,
+      "sha256": "e5a60c7451db2ed60ad9193831b5acdb941eef502452cb178032962d90a2a5d7"
+    }
+  ],
+  "archive_retained": false,
+  "load_filter": {
+    "load_filter": "vendors=Metro,Walmart",
+    "product_rows_source": 197809,
+    "product_rows_loaded": 64942,
+    "raw_rows_source": 82937723,
+    "raw_rows_loaded": 16782322
+  },
+  "extract": {
+    "extract_date": "2026-12-07",
+    "products_shipped": 3527,
+    "built_utc": "2026-12-08T16:19:04.990760+00:00"
+  },
+  "run": "https://github.com/MhBaigtw/DE-Grocery-Price-tool/actions/runs/48104009724"
+}
